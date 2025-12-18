@@ -1,0 +1,7 @@
+{
+  "name": "Financeiro Pro - Gestão Exclusiva",
+  "description": "Aplicativo de controle financeiro pessoal com gestão de Ordens de Serviço, gastos e saldo real, integrado com inteligência artificial para resumos inteligentes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
